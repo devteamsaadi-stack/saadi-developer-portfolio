@@ -1,0 +1,1 @@
+This folder contains the GitHub Pages deployment workflow for the portfolio.
